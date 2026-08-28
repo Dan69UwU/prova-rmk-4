@@ -17,19 +17,25 @@ col_pins = ["PIN_19", "PIN_20", "PIN_21"]
 
 [layout]
 rows = 4
-cols = 3
-layers = 2
+cols = 12
+layers = 3
 keymap = [
     [
-        ["A", "B", "C"],
-        ["Kc1", "Kc2", "Kc3"],
-        ["LCtrl", "MO(1)", "LShift"],
-        ["OSL(1)", "LT(2, Kc9)", "LM(1, LShift | LGui)"]
+        ["Tab", "Q", "W", "E", "R", "T",           "Y", "U", "I", "O", "P", "BSpace"],
+        ["LShift", "A", "S", "D", "F", "G",        "H", "J", "K", "L", "SColon", "Escape"],
+        ["LCtrl", "Z", "X", "C", "V", "B",         "N", "M", "Comma", "Quote", "Slash", "CapsLock"],
+        ["_", "_", "_", "LGui", "LAlt", "Space",   "Space", "MO(2)", "TG(1)", "_", "_", "_"]
     ],
     [
-        ["_", "TT(1)", "TG(2)"],
-        ["_", "_", "_"],
-        ["_", "_", "_"],
-        ["_", "_", "_"]
+        ["SysReset", "BLE_Clear", "_", "_", "_", "_",          "KpPlus", "N1", "N2", "N3", "N0", "_"],
+        ["Bootloader", "_", "_", "Up", "_", "_",               "Minus", "N4", "N5", "N6", "_", "_"],
+        ["_", "_", "Left", "Down", "Right", "_",               "KpAsterisk", "N7", "N8", "N9", "_", "Bootloader"],
+        ["_", "_", "_", "LGui", "_", "Space",                  "Enter", "Slash", "TG(0)", "_", "_", "_"]
     ],
+    [
+        ["Tab", "S(N1)", "S(N2)", "S(N3)", "S(N7)", "S(N5)",     "S(N6)", "S(N4)", "S(N8)", "S(N9)", "S(N0)", "BSpace"],
+        ["LCtrl", "Mute", "VolDown", "VolUp", "S(Comma)", "S(Dot)", "Minus", "Equal", "LBracket", "RBracket", "Backslash", "Grave"],
+        ["LShift", "_", "_", "_", "_", "_",                      "S(Minus)", "S(Equal)", "S(LBracket)", "S(RBracket)", "S(Backslash)", "S(Grave)"],
+        ["_", "_", "_", "LGui", "_", "Space",                    "Space", "_", "RAlt", "_", "_", "_"]
+    ]
 ]
